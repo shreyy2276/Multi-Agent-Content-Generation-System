@@ -1,0 +1,120 @@
+{
+  "page_type": "comparison",
+  "products": {
+    "product_a": {
+      "name": "GlowBoost Vitamin C Serum",
+      "concentration": "10% Vitamin C",
+      "price": "₹699",
+      "skin_types": [
+        "Oily",
+        "Combination"
+      ],
+      "key_ingredients": [
+        "Vitamin C",
+        "Hyaluronic Acid"
+      ],
+      "benefits": [
+        "Brightening",
+        "Fades dark spots"
+      ]
+    },
+    "product_b": {
+      "name": "RadiantGlow Vitamin C Serum",
+      "concentration": "15% Vitamin C",
+      "price": "₹899",
+      "skin_types": [
+        "Normal",
+        "Dry"
+      ],
+      "key_ingredients": [
+        "Vitamin C",
+        "Niacinamide",
+        "Vitamin E"
+      ],
+      "benefits": [
+        "Anti-aging",
+        "Hydration",
+        "Even skin tone"
+      ]
+    }
+  },
+  "comparison_matrix": {
+    "price": {
+      "product_a_value": "₹699",
+      "product_b_value": "₹899",
+      "analysis": "Product A is ₹200 more affordable"
+    },
+    "concentration": {
+      "product_a_value": "10% Vitamin C",
+      "product_b_value": "15% Vitamin C",
+      "analysis": "Product B has a higher concentration (15.0% vs 10.0%), which may be more potent but also potentially more irritating."
+    },
+    "ingredients": {
+      "product_a_ingredients": [
+        "Vitamin C",
+        "Hyaluronic Acid"
+      ],
+      "product_b_ingredients": [
+        "Vitamin C",
+        "Niacinamide",
+        "Vitamin E"
+      ],
+      "common_ingredients": [
+        "Vitamin C"
+      ],
+      "unique_to_a": [
+        "Hyaluronic Acid"
+      ],
+      "unique_to_b": [
+        "Niacinamide",
+        "Vitamin E"
+      ]
+    },
+    "benefits": {
+      "product_a_benefits": [
+        "Brightening",
+        "Fades dark spots"
+      ],
+      "product_b_benefits": [
+        "Anti-aging",
+        "Hydration",
+        "Even skin tone"
+      ],
+      "analysis": "Product A focuses on Brightening, Fades dark spots, while Product B emphasizes Anti-aging, Hydration, Even skin tone."
+    },
+    "skin_types": {
+      "product_a_targets": [
+        "Oily",
+        "Combination"
+      ],
+      "product_b_targets": [
+        "Normal",
+        "Dry"
+      ],
+      "overlap": [],
+      "analysis": "Product A is designed for Oily, Combination skin, while Product B targets Normal, Dry skin."
+    },
+    "usage": {
+      "product_a_usage": "Apply 2–3 drops in the morning before sunscreen",
+      "product_b_usage": "Apply 3-4 drops in the evening after cleansing",
+      "analysis": "Product A is designed for morning use, while Product B is recommended for evening application."
+    }
+  },
+  "winners": {
+    "price": "Product A",
+    "concentration": "Product B",
+    "ingredients": "Product B"
+  },
+  "recommendation": "Choose GlowBoost Vitamin C Serum if you have Oily, Combination skin and prefer morning application. Choose RadiantGlow Vitamin C Serum if you have Normal, Dry skin and prefer evening application. Both products offer quality formulations at their respective price points.",
+  "metadata": {
+    "generated_at": "2025-12-27T00:17:09.475280",
+    "comparison_categories": [
+      "price",
+      "concentration",
+      "ingredients",
+      "benefits",
+      "skin_types",
+      "usage"
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "page_type": "product_description",
+  "product": {
+    "name": "GlowBoost Vitamin C Serum",
+    "concentration": "10% Vitamin C",
+    "metadata": {
+      "ingredient_count": 2,
+      "benefit_count": 2,
+      "skin_type_count": 2
+    }
+  },
+  "sections": {
+    "overview": {
+      "title": "Product Overview",
+      "description": "GlowBoost Vitamin C Serum is a 10% Vitamin C serum formulated for Oily, Combination skin types. It features Vitamin C, Hyaluronic Acid to deliver Brightening, Fades dark spots benefits."
+    },
+    "ingredients": {
+      "title": "Key Ingredients",
+      "ingredients_list": [
+        "Vitamin C",
+        "Hyaluronic Acid"
+      ],
+      "concentration": "10% Vitamin C",
+      "formatted_list": "Vitamin C, Hyaluronic Acid",
+      "active_ingredients": [
+        "Vitamin C"
+      ]
+    },
+    "benefits": {
+      "title": "Key Benefits",
+      "benefits_list": [
+        "Brightening",
+        "Fades dark spots"
+      ],
+      "formatted_text": "Brightening • Fades dark spots",
+      "primary_benefit": "Brightening"
+    },
+    "usage": {
+      "title": "How to Use",
+      "full_instructions": "Apply 2–3 drops in the morning before sunscreen",
+      "frequency": "Daily",
+      "timing": "Morning",
+      "amount": "2-3 drops",
+      "steps": [
+        "Apply serum to clean skin",
+        "Use before applying sunscreen"
+      ]
+    },
+    "safety": {
+      "title": "Safety Information",
+      "side_effects": "Mild tingling for sensitive skin",
+      "safety_level": "Generally Safe",
+      "suitable_for": [
+        "Oily",
+        "Combination"
+      ],
+      "precautions": [
+        "Patch test recommended for sensitive skin",
+        "Mild tingling may occur initially",
+        "Suitable for oily and combination skin types"
+      ],
+      "warning": "If irritation persists, discontinue use and consult a dermatologist."
+    },
+    "pricing": {
+      "title": "Pricing",
+      "price": "₹699",
+      "formatted_price": "₹699",
+      "currency": "INR",
+      "price_category": "Mid-range"
+    }
+  },
+  "metadata": {
+    "generated_at": "2025-12-27T00:17:09.475280",
+    "skin_types": [
+      "Oily",
+      "Combination"
+    ],
+    "total_sections": 6
+  }
+}
